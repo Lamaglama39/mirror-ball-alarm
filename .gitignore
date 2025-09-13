@@ -261,3 +261,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# custom
+lambda_function.zip
+layer
+venv
